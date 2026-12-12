@@ -1,0 +1,10 @@
+{
+  "schema":"philemma.source.v1","module":"Research","variables":["x","y"],
+  "lemmas":[
+    {"id":"false_square","assumptions":[],"claim":["(x+y)**2","x**2+y**2"],"depends_on":[]},
+    {"id":"outside_fragment","assumptions":[["x","y"]],"claim":["x**2","y**2"],"depends_on":[]},
+    {"id":"blocked_followup","assumptions":[],"claim":["x","x"],"depends_on":["false_square"]},
+    {"id":"conditional","assumptions":[["x","y"]],"claim":["x","y"],"depends_on":[]},
+    {"id":"missing_assumption","assumptions":[],"claim":["x","y"],"depends_on":["conditional"]}
+  ]
+}

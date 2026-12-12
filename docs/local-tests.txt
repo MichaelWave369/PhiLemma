@@ -1,0 +1,25 @@
+test_blocked_promotion_rehashed (test_compiler.CompilerTests.test_blocked_promotion_rehashed) ... ok
+test_conditional_assumptions_not_discarded (test_compiler.CompilerTests.test_conditional_assumptions_not_discarded) ... ok
+test_contradiction_is_not_unconditional (test_compiler.CompilerTests.test_contradiction_is_not_unconditional) ... ok
+test_cycle (test_compiler.CompilerTests.test_cycle) ... ok
+test_dependency_digest_rehashed (test_compiler.CompilerTests.test_dependency_digest_rehashed) ... ok
+test_dependency_used (test_compiler.CompilerTests.test_dependency_used) ... ok
+test_deterministic (test_compiler.CompilerTests.test_deterministic) ... ok
+test_duplicate_json_keys (test_compiler.CompilerTests.test_duplicate_json_keys) ... ok
+test_duplicate_lemma (test_compiler.CompilerTests.test_duplicate_lemma) ... ok
+test_exact_rational (test_compiler.CompilerTests.test_exact_rational) ... ok
+test_examples (test_compiler.CompilerTests.test_examples) ... ok
+test_expected_source_binding (test_compiler.CompilerTests.test_expected_source_binding) ... ok
+test_expression_rejections (test_compiler.CompilerTests.test_expression_rejections) ... ok
+test_impact (test_compiler.CompilerTests.test_impact) ... ok
+test_invalid_proof_rehashed (test_compiler.CompilerTests.test_invalid_proof_rehashed) ... ok
+test_invalid_witness_rehashed (test_compiler.CompilerTests.test_invalid_witness_rehashed) ... ok
+test_replay_has_no_search (test_compiler.CompilerTests.test_replay_has_no_search) ... ok
+test_research (test_compiler.CompilerTests.test_research) ... ok
+test_status_promotion_rehashed (test_compiler.CompilerTests.test_status_promotion_rehashed) ... ok
+test_unknown_dependency (test_compiler.CompilerTests.test_unknown_dependency) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.023s
+
+OK
