@@ -1,0 +1,16 @@
+{
+  "schema": "philemma.source.v1",
+  "module": "Altermath",
+  "variables": ["x", "y", "z", "s"],
+  "lemmas": [
+    {"id":"mirror_involution","assumptions":[],"claim":["-(-x)","x"],"depends_on":[]},
+    {"id":"scale_additivity","assumptions":[],"claim":["s*(x+y)","s*x+s*y"],"depends_on":[]},
+    {"id":"decimal_scale","assumptions":[["x+y","z"]],"claim":["100*x+100*y","100*z"],"depends_on":[]},
+    {"id":"mirror_scale","assumptions":[["x+y","z"]],"claim":["-100*x-100*y","-100*z"],"depends_on":["decimal_scale"]},
+    {"id":"reconstruct","assumptions":[["x","y"],["y","z"]],"claim":["x","z"],"depends_on":[]},
+    {"id":"recursive_expand","assumptions":[],"claim":["(x+y)**2","x**2+2*x*y+y**2"],"depends_on":[]},
+    {"id":"reflection_square","assumptions":[],"claim":["(-x)**2","x**2"],"depends_on":[]},
+    {"id":"projection_linearity","assumptions":[],"claim":["(x+y)/2","x/2+y/2"],"depends_on":[]},
+    {"id":"linked_reconstruction","assumptions":[["x","y"],["y","z"]],"claim":["10*x","10*z"],"depends_on":["reconstruct"]}
+  ]
+}
